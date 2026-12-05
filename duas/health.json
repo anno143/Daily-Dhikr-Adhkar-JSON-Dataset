@@ -30,22 +30,22 @@
       "id": 73,
       "topic": "health",
       "title": "Ruqyah for Healing",
-      "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
-      "transliteration": "Allahumma Rabban-nas, adhhibil-ba's, ishfi antash-Shafi, la shifa'a illa shifa'uk, shifa'an la yughadiru saqama",
-      "translation_english": "O Allah, Lord of mankind, remove the harm and heal, You are the Healer. There is no healing except Your healing, a healing that leaves no illness behind",
-      "translation_urdu": "اے اللہ! لوگوں کے رب! تکلیف دور کر دے اور شفا دے، تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں، ایسی شفا دے جو کوئی بیماری نہ چھوڑے",
+      "arabic": "أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، وَاشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "transliteration": "Adhhibil-ba'sa Rabban-nas, washfi antash-Shafi, la shifa'a illa shifa'uk, shifa'an la yughadiru saqama",
+      "translation_english": "Remove the harm, O Lord of mankind, and heal, You are the Healer. There is no healing except Your healing, a healing that leaves no illness behind",
+      "translation_urdu": "اے لوگوں کے رب! تکلیف دور کر دے اور شفا دے، تو ہی شفا دینے والا ہے، تیری شفا کے سوا کوئی شفا نہیں، ایسی شفا دے جو کوئی بیماری نہ چھوڑے",
       "when": "For oneself or a sick person, wiping with the right hand",
-      "reference": "Sahih al-Bukhari 5743; Sahih Muslim 2191"
+      "reference": "Sahih al-Bukhari 5750; Sahih Muslim 2191"
     },
     {
       "id": 74,
       "topic": "health",
       "title": "When Feeling Pain",
-      "arabic": "بِسْمِ اللَّهِ (ثَلَاثًا)، أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ (سَبْعًا)",
-      "transliteration": "Bismillah (3x), A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir (7x)",
-      "translation_english": "In the name of Allah (3x). I seek refuge in Allah and His power from the evil of what I feel and what I fear (7x)",
-      "translation_urdu": "اللہ کے نام سے (3 بار)۔ میں اللہ اور اس کی قدرت کی پناہ مانگتا ہوں اس تکلیف کے شر سے جو میں محسوس کرتا ہوں اور جس کا مجھے ڈر ہے (7 بار)",
-      "when": "Place your hand on the place of pain",
+      "arabic": "بِسْمِ اللَّهِ، أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+      "transliteration": "Bismillah, A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir",
+      "translation_english": "In the name of Allah. I seek refuge in Allah and His power from the evil of what I feel and what I fear",
+      "translation_urdu": "اللہ کے نام سے۔ میں اللہ اور اس کی قدرت کی پناہ مانگتا ہوں اس تکلیف کے شر سے جو میں محسوس کرتا ہوں اور جس کا مجھے ڈر ہے",
+      "when": "Place your hand on the place of pain, say 'Bismillah' 3x, then the rest 7x",
       "reference": "Sahih Muslim 2202"
     },
     {

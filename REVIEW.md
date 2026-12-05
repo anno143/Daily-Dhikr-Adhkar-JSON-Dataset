@@ -67,6 +67,63 @@ All other references were checked and match their entries.
 ## Not changed (owner's decision)
 
 1. **Transliteration is inconsistent for ظ.** Sometimes it's `dh` (*'Adheem*, *hifdhuhuma*), which is also the spelling for ذ (*dhikr*, *dhanbi*). Elsewhere it's `z` (*zalamtu*, *zalimin*, *manzar*). Choose one scheme, for example `z` or `ẓ` for ظ, and apply it everywhere.
-2. **Counts inside the text fields.** Dua 74 has `(ثَلَاثًا)` / `(سَبْعًا)` in the Arabic field, and Dua 34 has `(3 بار)` / `(3x)` in its translations. Apps that show the Arabic as recitable text would display these notes. Consider moving them to `when`.
+2. ~~Counts inside the text fields.~~ Fixed in the second review (Duas 34 and 74).
 3. **Dua 75** starts with `أَنِّي`, which is the Quran's wording after `إِذْ نَادَىٰ رَبَّهُ`. As a standalone dua it is usually said as `رَبِّ أَنِّي مَسَّنِيَ الضُّرُّ…` or kept as a quotation.
 4. **Weak or disputed narrations** (Abu Dawud 5096, the at-Tabarani salawat count, the mirror context) are kept but labelled. Remove them if the app should list only sahih/hasan material.
+
+---
+
+# Second Review: Checked Against the Source Texts
+
+Every entry's Arabic was compared word for word against the full Arabic text of the Quran and of Bukhari, Muslim, Abu Dawud, Tirmidhi, Ibn Majah, Nasa'i, Malik and al-Adab al-Mufrad. Hadith numbers that needed confirming were checked on sunnah.com and dorar.net.
+
+**Quran:** all 41 Quranic entries match the Mushaf (Hafs) letter for letter. The only differences are Mushaf spelling conventions, which are correct.
+
+## Arabic changed to match the cited source
+
+| Entry | Problem | Fix |
+|---|---|---|
+| Dua 2 (Lying down) | Read `بِاسْمِكَ رَبِّي … فَإِنْ أَمْسَكْتَ`, a mix of narrations. Bukhari 6320 reads `بِاسْمِكَ رَبِّ … إِنْ أَمْسَكْتَ` | Matched Bukhari 6320. Noted that Muslim 2714 has `فَاغْفِرْ لَهَا` |
+| Dua 6 (Leaving home) | `وَلَا حَوْلَ`: Abu Dawud 5095 and Tirmidhi 3426 have no `وَ` | `لَا حَوْلَ` |
+| Dua 23 (Four things) | Grave first, then Hell: matches neither source exactly. Muslim 588 has Hell first | Muslim 588 order, all four text fields |
+| Dua 30 (For the one who feeds you) | `وَاسْقِ مَنْ سَقَانِي`. Muslim 2055 reads `وَأَسْقِ مَنْ أَسْقَانِي` | Matched Muslim |
+| Dua 31 (Wearing clothes) | Abu Dawud 4023 reads `كَسَانِي هَٰذَا الثَّوْبَ` | Added `الثَّوْبَ` |
+| Dua 73 (Ruqyah) | `اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي` is not found in any one narration. Bukhari 5743 says `اشْفِهِ` (heal *him*) | Bukhari 5750 / Muslim 2191 wording: `أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، وَاشْفِ أَنْتَ الشَّافِي…` |
+| Dua 74 (Pain) | `(ثَلَاثًا)` / `(سَبْعًا)` inside the recitable Arabic | Moved the counts to `when` |
+| Dua 82 (New moon) | Tirmidhi 3451 reads `أَهْلِلْهُ` | `أَهْلِلْهُ` (*ahlilhu*) |
+| Dua 102 (Graves) | `بِكُمْ` isn't in Muslim 975 (it's in Aisha's narration, Muslim 974, which has other differences) | Removed `بِكُمْ` |
+| Adhkar 20 (Istighfar, complete) | The wording with `الْعَظِيمَ` is Tirmidhi 3577's, which reads `الْحَيَّ الْقَيُّومَ`. Abu Dawud 1517 has no `الْعَظِيمَ` | Tirmidhi's vowelling. Reference notes the Abu Dawud difference and adds Tirmidhi 3397 (3x before sleep) |
+| Adhkar 23 (Raditu billahi) | `صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ` was inserted into the narrated wording | Removed from the Arabic and transliteration (the English keeps it in parentheses) |
+
+## References corrected
+
+| Entry | Problem | Fix |
+|---|---|---|
+| Adhkar 7 | Bukhari 6406 has the phrases in reverse order (`سُبْحَانَ اللَّهِ الْعَظِيمِ` first) | Bukhari 6682, 7563; Muslim 2694 |
+| Adhkar 11 | Abu Dawud 832 ends at `إِلَّا بِاللَّهِ`, without `الْعَلِيِّ الْعَظِيمِ` | Added Ibn Majah 3878, which has it |
+| Adhkar 22 | This is Abu ad-Darda's own statement (mawquf). It also contains "whether sincere or not", which scholars flag. Al-Albani grades it mawdu' | Grading noted in `recommended_count` and `reference` |
+| Adhkar 23 | Abu Dawud 5072 reads `رَضِينَا … رَسُولًا`, and "3x" comes from neither cited source | Tirmidhi 3389 first; added Ibn Majah 3870 and Musnad Ahmad 18967 (3x) |
+| Adhkar 25 | "3x evening" had no source | Tirmidhi 3604 |
+| Dua 37 | Ibn Majah 2825 is the Prophet ﷺ saying `أَسْتَوْدِعُكَ` **to** a traveller. The traveller's `أَسْتَوْدِعُكُمُ` is in Ahmad | Musnad Ahmad 9230 |
+| Dua 41 | Bukhari 6369 has `الْجُبْنِ وَالْبُخْلِ` (reverse order) | Bukhari 6363, which matches the text |
+| Dua 48 | Printed Tirmidhi 3513 adds `كَرِيمٌ`, which the text here (correctly) omits | Noted it, and added Ibn Majah 3850 (without `كَرِيمٌ`) |
+| Dua 70 | The `أُعِيذُكُمَا` wording isn't Bukhari 3371's (`أَعُوذُ`) | Abu Dawud 4737, Tirmidhi 2060; Bukhari kept as secondary |
+| Dua 77 | Bukhari 1032 has no `اللَّهُمَّ` | Added al-Adab al-Mufrad 686 |
+| Dua 81 | "Muwatta 1801" isn't a valid number. It is also a Companion's practice, not a hadith | Muwatta Malik 56:26; al-Adab al-Mufrad 723. `when` says it is Ibn az-Zubayr's practice |
+| Dua 15 | No source for leaving with the left foot | al-Mustadrak of al-Hakim (Anas) |
+
+## Translations
+
+| Entry | Fix |
+|---|---|
+| Adhkar 13 | Urdu `اپنے گناہوں` → `اپنے گناہ` (`ذَنْبِي` is singular). Transliteration `ad-dhunuba` → `adh-dhunuba` |
+| Dua 24 | Urdu `مجھے اور میری اولاد کو…` made all offspring the object. `وَمِن ذُرِّيَّتِي` means "and from among my offspring" |
+| Dua 34 | `(3x)` / `(3 بار)` written out in full |
+| Dua 65 | Urdu `جیون ساتھیوں` (Hindi usage) → `شریکِ حیات` |
+| Adhkar 12 | The 100x and 10x virtues were merged. They are now listed separately |
+| Adhkar 26, Duas 49, 100 | Marked as the opening of a longer dua |
+
+## Still for the owner to decide
+
+- **Adhkar 6 / Dua 6 Urdu** renders the hawqalah with its traditional explanation (`گناہوں سے بچنے کی طاقت اور نیکی کی قوت`) rather than literally. This is common in Urdu, so it was left as is.
+- Previous items 1, 3 and 4 above still stand.

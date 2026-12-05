@@ -13,7 +13,7 @@
       "translation_english": "O Allah, make it a beneficial rain",
       "translation_urdu": "اے اللہ! اسے نفع دینے والی بارش بنا",
       "when": "When it rains",
-      "reference": "Sahih al-Bukhari 1032"
+      "reference": "Sahih al-Bukhari 1032 ('sayyiban nafi'a'); al-Adab al-Mufrad 686 (with 'Allahumma')"
     },
     {
       "id": 78,
@@ -56,15 +56,15 @@
       "transliteration": "Subhanal-ladhi yusabbihur-ra'du bi hamdihi wal-mala'ikatu min khifatih",
       "translation_english": "Glory be to the One whom the thunder glorifies with His praise, as do the angels out of fear of Him",
       "translation_urdu": "پاک ہے وہ جس کی تسبیح گرج اس کی حمد کے ساتھ کرتی ہے اور فرشتے بھی اس کے خوف سے",
-      "when": "When hearing thunder",
-      "reference": "Muwatta Malik 1801 (from Abdullah ibn az-Zubayr); Quran 13:13"
+      "when": "When hearing thunder (the practice of Abdullah ibn az-Zubayr, not a hadith of the Prophet ﷺ)",
+      "reference": "Muwatta Malik 56:26; al-Adab al-Mufrad 723; Quran 13:13"
     },
     {
       "id": 82,
       "topic": "weather",
       "title": "Seeing the New Moon",
-      "arabic": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
-      "transliteration": "Allahumma ahillahu 'alayna bil-yumni wal-iman, was-salamati wal-Islam, Rabbi wa Rabbukallah",
+      "arabic": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالْإِيمَانِ، وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",
+      "transliteration": "Allahumma ahlilhu 'alayna bil-yumni wal-iman, was-salamati wal-Islam, Rabbi wa Rabbukallah",
       "translation_english": "O Allah, let this moon appear on us with blessings and faith, safety and Islam. My Lord and your Lord is Allah",
       "translation_urdu": "اے اللہ! اس چاند کو ہم پر برکت، ایمان، سلامتی اور اسلام کے ساتھ طلوع فرما۔ (اے چاند!) میرا اور تیرا رب اللہ ہے",
       "when": "When sighting the new crescent moon",
