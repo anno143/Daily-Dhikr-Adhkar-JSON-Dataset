@@ -24,7 +24,7 @@
       "translation_english": "O Allah, I ask You from Your bounty",
       "translation_urdu": "اے اللہ! میں تجھ سے تیرا فضل مانگتا ہوں",
       "when": "When leaving the mosque (leave with the left foot)",
-      "reference": "Sahih Muslim 713"
+      "reference": "Sahih Muslim 713; al-Mustadrak of al-Hakim (Anas: right foot on entering, left on leaving)"
     },
     {
       "id": 16,
@@ -107,12 +107,12 @@
       "id": 23,
       "topic": "mosque_prayer",
       "title": "Refuge from Four Things",
-      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
-      "transliteration": "Allahumma inni a'udhu bika min 'adhabil-qabr, wa min 'adhabi jahannam, wa min fitnatil-mahya wal-mamat, wa min sharri fitnatil-masihid-dajjal",
-      "translation_english": "O Allah, I seek refuge in You from the punishment of the grave, from the punishment of Hell, from the trials of life and death, and from the evil of the trial of the False Messiah",
-      "translation_urdu": "اے اللہ! میں تیری پناہ مانگتا ہوں قبر کے عذاب سے، جہنم کے عذاب سے، زندگی اور موت کے فتنے سے، اور مسیح دجال کے فتنے کے شر سے",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+      "transliteration": "Allahumma inni a'udhu bika min 'adhabi jahannam, wa min 'adhabil-qabr, wa min fitnatil-mahya wal-mamat, wa min sharri fitnatil-masihid-dajjal",
+      "translation_english": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah",
+      "translation_urdu": "اے اللہ! میں تیری پناہ مانگتا ہوں جہنم کے عذاب سے، قبر کے عذاب سے، زندگی اور موت کے فتنے سے، اور مسیح دجال کے فتنے کے شر سے",
       "when": "In the final sitting, before salam",
-      "reference": "Sahih Muslim 588; Sahih al-Bukhari 1377"
+      "reference": "Sahih Muslim 588; Sahih al-Bukhari 1377 (similar wording)"
     },
     {
       "id": 24,
@@ -121,7 +121,7 @@
       "arabic": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
       "transliteration": "Rabbij'alni muqimas-salati wa min dhurriyyati, Rabbana wa taqabbal du'a",
       "translation_english": "My Lord, make me an establisher of prayer, and from my descendants. Our Lord, and accept my supplication",
-      "translation_urdu": "اے میرے رب! مجھے اور میری اولاد کو نماز قائم کرنے والا بنا، اے ہمارے رب! اور میری دعا قبول فرما",
+      "translation_urdu": "اے میرے رب! مجھے نماز قائم کرنے والا بنا اور میری اولاد میں سے بھی، اے ہمارے رب! اور میری دعا قبول فرما",
       "when": "Anytime, especially in prayer",
       "reference": "Quran 14:40"
     }
