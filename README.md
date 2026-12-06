@@ -1,6 +1,6 @@
 # Daily Adhkar & Duas — JSON Dataset
 
-A clean, ready-to-use JSON dataset of **29 adhkar (أذكار)** and **114 authentic duas (دعائیں) in 19 topics**, each in **Arabic, English and Urdu** with transliteration and a **hadith or Quran reference**.
+A clean, ready-to-use JSON dataset of **65 adhkar (أذكار)** and **114 authentic duas (دعائیں) in 19 topics**, each in **Arabic, English and Urdu** with transliteration and a **hadith or Quran reference**.
 
 > "Remember Me, and I will remember you." — *Surah Al-Baqarah, 2:152*
 >
@@ -20,7 +20,7 @@ This dataset powers the Dhikr and Dua sections of **[Fajr: Prayer Alarm & Adhan]
 
 ## Features
 
-- **29 adhkar**: tasbih, tahmid, takbir, istighfar, salawat, after-prayer and morning & evening adhkar
+- **65 adhkar**: complete **after-salah**, **morning** and **evening** adhkar as taught in the hadith (each list in recitation order), plus tasbih, tahmid, takbir, istighfar and salawat
 - **114 duas** in **19 topics**: sleep, travel, food, prayer, distress, family, health, weather, Quranic duas and more
 - Fully vocalized Arabic (with harakat)
 - Transliteration for easy reading
@@ -33,7 +33,7 @@ This dataset powers the Dhikr and Dua sections of **[Fajr: Prayer Alarm & Adhan]
 ## Files
 
 ```
-Adhkar.json               # all 29 adhkar
+Adhkar.json               # all 65 adhkar
 Duas.json                 # all 114 duas + topic index (source of truth)
 duas/
   sleep.json              # one file per topic
@@ -58,8 +58,9 @@ scripts/
     "transliteration": "SubhanAllah",
     "translation_english": "Glory be to Allah",
     "translation_urdu": "اللہ پاک ہے",
-    "recommended_count": "33x after prayer / anytime",
+    "recommended_count": "33x after every obligatory prayer / anytime",
     "category": "after_prayer",
+    "order": 5,
     "reference": "Sahih Muslim 597"
   }
 ]
@@ -75,52 +76,92 @@ scripts/
 | `translation_urdu` | string | Urdu translation |
 | `recommended_count` | string | How many times and when to recite, with its virtue where reported |
 | `category` | string | One of the categories below |
+| `order` | int | Position within its category, in the order the adhkar are usually recited. Sort by it to show a list |
 | `reference` | string | Quran or hadith source |
 
 ### Categories
 
 | `category` | Meaning | Count |
 |---|---|---|
+| `after_prayer` | After the obligatory prayers (salah) | 15 |
+| `morning` | Morning adhkar (from Fajr until sunrise or the forenoon) | 16 |
+| `evening` | Evening adhkar (from Asr until Maghrib or the night) | 17 |
 | `general` | Anytime dhikr | 9 |
-| `after_prayer` | After the obligatory prayers | 6 |
-| `morning_evening` | Morning & evening adhkar | 6 |
 | `forgiveness` | Istighfar | 5 |
 | `salawat` | Blessings on the Prophet ﷺ | 2 |
 | `distress` | In times of worry | 1 |
 
 ### Full List
 
-| # | Dhikr | Category |
-|---|---|---|
-| 1 | Tasbih | `after_prayer` |
-| 2 | Tahmid | `after_prayer` |
-| 3 | Takbir | `after_prayer` |
-| 4 | Tahlil | `general` |
-| 5 | Istighfar | `forgiveness` |
-| 6 | Hawqalah | `general` |
-| 7 | Tasbih wa Bihamdihi | `general` |
-| 8 | Hasbunallah | `distress` |
-| 9 | Salawat (Short) | `salawat` |
-| 10 | Salawat Ibrahimiyyah | `salawat` |
-| 11 | Third Kalima (Tamjeed) | `general` |
-| 12 | Tahlil (Long/Complete) | `general` |
-| 13 | Sayyidul Istighfar (Master Prayer for Forgiveness) | `forgiveness` |
-| 14 | Ta'awwudh | `general` |
-| 15 | Basmalah | `general` |
-| 16 | Kalima Tayyibah (First Kalima) | `general` |
-| 17 | Tasbih wa Bihamdihi (Short) | `general` |
-| 18 | Tasbih of Juwayriyah | `morning_evening` |
-| 19 | Istighfar with Tawbah | `forgiveness` |
-| 20 | Istighfar (Complete) | `forgiveness` |
-| 21 | Rabbighfir li wa tub 'alayya | `forgiveness` |
-| 22 | Hasbiyallahu | `morning_evening` |
-| 23 | Raditu Billahi Rabban | `morning_evening` |
-| 24 | Bismillahilladhi La Yadurru | `morning_evening` |
-| 25 | A'udhu bi Kalimatillah | `morning_evening` |
-| 26 | Dua for Well-being | `morning_evening` |
-| 27 | Allahumma Antas-Salam | `after_prayer` |
-| 28 | Allahumma A'inni | `after_prayer` |
-| 29 | Ayat al-Kursi | `after_prayer` |
+Morning, evening and after-salah adhkar are separate lists. A dhikr that is said at more than one time (e.g. Ayat al-Kursi, the three Quls, Sayyid al-Istighfar) has its own entry in each list, with the count and virtue for that time. The array is grouped by category and sorted by `order`; `id` is unique and stable, but is not the recitation order.
+
+| # | Dhikr | Category | Order |
+|---|---|---|---|
+| 30 | Istighfar after Salam | `after_prayer` | 1 |
+| 27 | Allahumma Antas-Salam | `after_prayer` | 2 |
+| 31 | La Mani'a lima A'tayt | `after_prayer` | 3 |
+| 32 | Tahlil of Ibn az-Zubayr | `after_prayer` | 4 |
+| 1 | Tasbih | `after_prayer` | 5 |
+| 2 | Tahmid | `after_prayer` | 6 |
+| 3 | Takbir | `after_prayer` | 7 |
+| 33 | Completing the Hundred | `after_prayer` | 8 |
+| 29 | Ayat al-Kursi | `after_prayer` | 9 |
+| 34 | Al-Mu'awwidhat (Al-Ikhlas, Al-Falaq, An-Nas) | `after_prayer` | 10 |
+| 28 | Allahumma A'inni | `after_prayer` | 11 |
+| 35 | Ta'awwudh of Sa'd after Prayer | `after_prayer` | 12 |
+| 36 | Rabbi Qini 'Adhabak | `after_prayer` | 13 |
+| 37 | Tahlil after Fajr (10x) | `after_prayer` | 14 |
+| 38 | After Fajr: Beneficial Knowledge | `after_prayer` | 15 |
+| 39 | Ayat al-Kursi | `morning` | 1 |
+| 40 | Al-Mu'awwidhat (Al-Ikhlas, Al-Falaq, An-Nas) | `morning` | 2 |
+| 41 | Asbahna wa Asbahal-Mulku Lillah | `morning` | 3 |
+| 42 | Allahumma Bika Asbahna | `morning` | 4 |
+| 43 | Sayyidul Istighfar (Master Prayer for Forgiveness) | `morning` | 5 |
+| 44 | Allahumma 'Alimal-Ghaybi wash-Shahadah | `morning` | 6 |
+| 26 | Dua for Well-being and Protection | `morning` | 7 |
+| 45 | Allahumma 'Afini fi Badani | `morning` | 8 |
+| 24 | Bismillahilladhi La Yadurru | `morning` | 9 |
+| 23 | Raditu Billahi Rabban | `morning` | 10 |
+| 46 | Ya Hayyu Ya Qayyum | `morning` | 11 |
+| 47 | Asbahna 'ala Fitratil-Islam | `morning` | 12 |
+| 22 | Hasbiyallahu | `morning` | 13 |
+| 48 | Tahlil (Morning) | `morning` | 14 |
+| 18 | Tasbih of Juwayriyah | `morning` | 15 |
+| 49 | Tasbih wa Bihamdihi (Short) | `morning` | 16 |
+| 50 | Ayat al-Kursi | `evening` | 1 |
+| 51 | Al-Mu'awwidhat (Al-Ikhlas, Al-Falaq, An-Nas) | `evening` | 2 |
+| 52 | Last Two Verses of Al-Baqarah | `evening` | 3 |
+| 53 | Amsayna wa Amsal-Mulku Lillah | `evening` | 4 |
+| 54 | Allahumma Bika Amsayna | `evening` | 5 |
+| 55 | Sayyidul Istighfar (Master Prayer for Forgiveness) | `evening` | 6 |
+| 56 | Allahumma 'Alimal-Ghaybi wash-Shahadah | `evening` | 7 |
+| 57 | Dua for Well-being and Protection | `evening` | 8 |
+| 58 | Allahumma 'Afini fi Badani | `evening` | 9 |
+| 59 | Bismillahilladhi La Yadurru | `evening` | 10 |
+| 60 | Raditu Billahi Rabban | `evening` | 11 |
+| 61 | Ya Hayyu Ya Qayyum | `evening` | 12 |
+| 62 | Amsayna 'ala Fitratil-Islam | `evening` | 13 |
+| 63 | Hasbiyallahu | `evening` | 14 |
+| 64 | Tahlil (Evening) | `evening` | 15 |
+| 25 | A'udhu bi Kalimatillah | `evening` | 16 |
+| 65 | Tasbih wa Bihamdihi (Short) | `evening` | 17 |
+| 4 | Tahlil | `general` | 1 |
+| 6 | Hawqalah | `general` | 2 |
+| 7 | Tasbih wa Bihamdihi | `general` | 3 |
+| 11 | Third Kalima (Tamjeed) | `general` | 4 |
+| 12 | Tahlil (Long/Complete) | `general` | 5 |
+| 14 | Ta'awwudh | `general` | 6 |
+| 15 | Basmalah | `general` | 7 |
+| 16 | Kalima Tayyibah (First Kalima) | `general` | 8 |
+| 17 | Tasbih wa Bihamdihi (Short) | `general` | 9 |
+| 5 | Istighfar | `forgiveness` | 1 |
+| 13 | Sayyidul Istighfar (Master Prayer for Forgiveness) | `forgiveness` | 2 |
+| 19 | Istighfar with Tawbah | `forgiveness` | 3 |
+| 20 | Istighfar (Complete) | `forgiveness` | 4 |
+| 21 | Rabbighfir li wa tub 'alayya | `forgiveness` | 5 |
+| 9 | Salawat (Short) | `salawat` | 1 |
+| 10 | Salawat Ibrahimiyyah | `salawat` | 2 |
+| 8 | Hasbunallah | `distress` | 1 |
 
 ## Duas
 
@@ -203,9 +244,12 @@ https://raw.githubusercontent.com/anno143/Daily-Dhikr-Adhkar-JSON-Dataset/main/d
 ```js
 const base = "https://raw.githubusercontent.com/anno143/Daily-Dhikr-Adhkar-JSON-Dataset/main";
 
-// All adhkar for after prayer
+// After-salah, morning and evening adhkar, in recitation order
 const adhkar = await (await fetch(`${base}/Adhkar.json`)).json();
-const afterPrayer = adhkar.filter(d => d.category === "after_prayer");
+const byCategory = cat => adhkar.filter(d => d.category === cat).sort((a, b) => a.order - b.order);
+const afterPrayer = byCategory("after_prayer");
+const morning = byCategory("morning");
+const evening = byCategory("evening");
 
 // One dua topic
 const travel = await (await fetch(`${base}/duas/travel.json`)).json();

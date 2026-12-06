@@ -127,3 +127,34 @@ Every entry's Arabic was compared word for word against the full Arabic text of 
 
 - **Adhkar 6 / Dua 6 Urdu** renders the hawqalah with its traditional explanation (`گناہوں سے بچنے کی طاقت اور نیکی کی قوت`) rather than literally. This is common in Urdu, so it was left as is.
 - Previous items 1, 3 and 4 above still stand.
+
+---
+
+# Third Review: Morning, Evening and After-Salah Adhkar
+
+## Arabic text
+
+A rendering issue was reported for the sleep duas (Duas 1 and 2). Their stored text was checked codepoint by codepoint and matches Sahih al-Bukhari 6324 and 6320 letter for letter. It contains only standard Arabic letters and harakat: no Persian/Urdu look-alike letters (ی, ک, ہ), no presentation forms and no invisible characters. The same check was then run on every hadith-based entry, comparing it with the Arabic text of Bukhari, Muslim, Abu Dawud, Tirmidhi, Ibn Majah and Nasa'i. Every difference is a narrator's interjection (e.g. `أَوْ قَالَ…`), an agreed composite of two narrations, or an entry sourced from a book outside those six. No Arabic text needed correcting.
+
+Vowel marks that look shifted or misplaced in an app come from how the text is rendered, not from the data. Use a font with full Arabic mark positioning (Amiri, Noto Naskh Arabic, Scheherazade New), and don't apply `letterSpacing` to Arabic text.
+
+## Morning, evening and after-salah lists
+
+Before this review, `morning_evening` was one mixed list of six entries, and `after_prayer` had six. An app showing "Morning", "Evening" and "After Salah" screens therefore showed nearly the same short list everywhere. These are now three complete, separate categories, each in recitation order (new `order` field):
+
+| Category | Entries | Main sources |
+|---|---|---|
+| `after_prayer` | 15 | Muslim 591, 593, 594, 597, 709; Bukhari 844, 2822; Abu Dawud 1522, 1523; Tirmidhi 2903, 3474; Ibn Majah 925; an-Nasa'i al-Kubra 9928 |
+| `morning` | 16 | Muslim 2692, 2723, 2726; Bukhari 3293, 6306; Abu Dawud 5067, 5068, 5074, 5077, 5082, 5088, 5090; Tirmidhi 3389, 3392, 3529, 3575; Ahmad 15367 |
+| `evening` | 17 | As morning, with the evening wording (`أَمْسَيْنَا`, `هَٰذِهِ اللَّيْلَةِ`), plus Bukhari 5009 (last two verses of al-Baqarah) and Tirmidhi 3604 (A'udhu bi kalimatillah) |
+
+Changes to existing entries:
+
+| Entry | Change |
+|---|---|
+| Adhkar 18, 22, 23, 24, 26 | `morning_evening` → `morning`. Each now has an evening twin with its own id |
+| Adhkar 25 | `morning_evening` → `evening` (Tirmidhi 3604 says "in the evening") |
+| Adhkar 26 | Held only the first sentence of Abu Dawud 5074. It now has the full dua (well-being, covering faults, protection from all six sides) |
+| Adhkar 1–3, 27–29 | Counts now say "after every obligatory prayer" and give the virtue where reported |
+
+The texts were checked against the Arabic of the six books above, and the Quran passages (2:255, 2:285–286, 112–114) against the Tanzil text. Narrations with a disputed grading are kept but marked as such: Adhkar 22 (Abu Dawud 5081) and Adhkar 37 (Tirmidhi 3474). Three references come from books that weren't available to check online: Ayat al-Kursi in the morning and evening (an-Nasa'i al-Kubra 10730, Ibn Hibban 784, al-Hakim 2072), *Ya Hayyu ya Qayyum* (al-Hakim 1/545) and *Asbahna 'ala fitratil-Islam* (Ahmad 15367). The wording follows Hisn al-Muslim. Confirm the numbers against your edition.
