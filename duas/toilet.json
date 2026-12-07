@@ -2,28 +2,37 @@
   "topic": "toilet",
   "title_en": "Toilet",
   "title_ur": "بیت الخلاء",
+  "title_ar": "الخلاء",
   "count": 2,
   "duas": [
     {
       "id": 9,
       "topic": "toilet",
       "title": "Entering the Toilet",
+      "title_ar": "دخول الخلاء",
+      "title_ur": "بیت الخلاء میں داخل ہوتے وقت",
       "arabic": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
       "transliteration": "Bismillah, Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith",
       "translation_english": "In the name of Allah. O Allah, I seek refuge in You from male and female evil beings",
       "translation_urdu": "اللہ کے نام سے۔ اے اللہ! میں ناپاک جنوں اور ناپاک جنیوں (شر) سے تیری پناہ مانگتا ہوں",
       "when": "Before entering the toilet",
+      "when_ar": "قبل دخول الخلاء",
+      "when_ur": "بیت الخلاء میں داخل ہونے سے پہلے",
       "reference": "Sahih al-Bukhari 142; Jami' at-Tirmidhi 606"
     },
     {
       "id": 10,
       "topic": "toilet",
       "title": "Leaving the Toilet",
+      "title_ar": "الخروج من الخلاء",
+      "title_ur": "بیت الخلاء سے نکلتے وقت",
       "arabic": "غُفْرَانَكَ",
       "transliteration": "Ghufranak",
       "translation_english": "I seek Your forgiveness",
       "translation_urdu": "(اے اللہ!) میں تیری مغفرت چاہتا ہوں",
       "when": "After leaving the toilet",
+      "when_ar": "بعد الخروج من الخلاء",
+      "when_ur": "بیت الخلاء سے نکلنے کے بعد",
       "reference": "Sunan Abi Dawud 30; Jami' at-Tirmidhi 7"
     }
   ]
