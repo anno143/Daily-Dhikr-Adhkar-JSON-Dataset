@@ -25,6 +25,7 @@ This dataset powers the Dhikr and Dua sections of **[Fajr: Prayer Alarm & Adhan]
 - Fully vocalized Arabic (with harakat)
 - Transliteration for easy reading
 - English and **Urdu (اردو)** translations
+- Every title, topic name and recitation note in **Arabic, English and Urdu**
 - When to recite, with recommended counts for adhkar
 - Hadith or Quran reference for every entry
 - One file per dua topic, plus a combined file with everything
@@ -54,11 +55,15 @@ scripts/
   {
     "id": 1,
     "dhikr": "Tasbih",
+    "dhikr_ar": "التسبيح",
+    "dhikr_ur": "تسبیح",
     "arabic": "سُبْحَانَ اللَّهِ",
     "transliteration": "SubhanAllah",
     "translation_english": "Glory be to Allah",
     "translation_urdu": "اللہ پاک ہے",
     "recommended_count": "33x after every obligatory prayer / anytime",
+    "recommended_count_ar": "33 مرة بعد كل صلاة مفروضة / في أي وقت",
+    "recommended_count_ur": "ہر فرض نماز کے بعد 33 مرتبہ / کسی بھی وقت",
     "category": "after_prayer",
     "order": 5,
     "reference": "Sahih Muslim 597"
@@ -69,27 +74,31 @@ scripts/
 | Field | Type | Description |
 |---|---|---|
 | `id` | int | Unique ID |
-| `dhikr` | string | Common name of the dhikr |
+| `dhikr` | string | Common name of the dhikr (English) |
+| `dhikr_ar` | string | Name of the dhikr in Arabic |
+| `dhikr_ur` | string | Name of the dhikr in Urdu |
 | `arabic` | string | Arabic text, vocalized |
 | `transliteration` | string | Latin transliteration |
 | `translation_english` | string | English translation |
 | `translation_urdu` | string | Urdu translation |
-| `recommended_count` | string | How many times and when to recite, with its virtue where reported |
+| `recommended_count` | string | How many times and when to recite, with its virtue where reported (English) |
+| `recommended_count_ar` | string | `recommended_count` in Arabic |
+| `recommended_count_ur` | string | `recommended_count` in Urdu |
 | `category` | string | One of the categories below |
 | `order` | int | Position within its category, in the order the adhkar are usually recited. Sort by it to show a list |
 | `reference` | string | Quran or hadith source |
 
 ### Categories
 
-| `category` | Meaning | Count |
-|---|---|---|
-| `after_prayer` | After the obligatory prayers (salah) | 15 |
-| `morning` | Morning adhkar (from Fajr until sunrise or the forenoon) | 16 |
-| `evening` | Evening adhkar (from Asr until Maghrib or the night) | 17 |
-| `general` | Anytime dhikr | 9 |
-| `forgiveness` | Istighfar | 5 |
-| `salawat` | Blessings on the Prophet ﷺ | 2 |
-| `distress` | In times of worry | 1 |
+| `category` | Meaning | العربية | اردو | Count |
+|---|---|---|---|---|
+| `after_prayer` | After the obligatory prayers (salah) | أذكار بعد الصلاة | نماز کے بعد کے اذکار | 15 |
+| `morning` | Morning adhkar (from Fajr until sunrise or the forenoon) | أذكار الصباح | صبح کے اذکار | 16 |
+| `evening` | Evening adhkar (from Asr until Maghrib or the night) | أذكار المساء | شام کے اذکار | 17 |
+| `general` | Anytime dhikr | أذكار عامة | عام اذکار | 9 |
+| `forgiveness` | Istighfar | الاستغفار | استغفار | 5 |
+| `salawat` | Blessings on the Prophet ﷺ | الصلاة على النبي ﷺ | درود شریف | 2 |
+| `distress` | In times of worry | أذكار الكرب | پریشانی کے اذکار | 1 |
 
 ### Full List
 
@@ -167,27 +176,27 @@ Morning, evening and after-salah adhkar are separate lists. A dhikr that is said
 
 ### Topics
 
-| `topic` | English | اردو | Duas | File |
-|---|---|---|---|---|
-| `sleep` | Sleeping & Waking | سونا اور جاگنا | 5 | [`duas/sleep.json`](duas/sleep.json) |
-| `home` | Home | گھر | 3 | [`duas/home.json`](duas/home.json) |
-| `toilet` | Toilet | بیت الخلاء | 2 | [`duas/toilet.json`](duas/toilet.json) |
-| `wudu` | Wudu (Ablution) | وضو | 3 | [`duas/wudu.json`](duas/wudu.json) |
-| `mosque_prayer` | Mosque & Prayer | مسجد اور نماز | 11 | [`duas/mosque_prayer.json`](duas/mosque_prayer.json) |
-| `food_drink` | Food & Drink | کھانا پینا | 6 | [`duas/food_drink.json`](duas/food_drink.json) |
-| `clothing` | Clothing | لباس | 2 | [`duas/clothing.json`](duas/clothing.json) |
-| `travel` | Travel | سفر | 5 | [`duas/travel.json`](duas/travel.json) |
-| `distress` | Distress, Anxiety & Debt | پریشانی، غم اور قرض | 10 | [`duas/distress.json`](duas/distress.json) |
-| `forgiveness` | Forgiveness | مغفرت | 5 | [`duas/forgiveness.json`](duas/forgiveness.json) |
-| `guidance_knowledge` | Guidance, Knowledge & Decisions | ہدایت، علم اور فیصلے | 10 | [`duas/guidance_knowledge.json`](duas/guidance_knowledge.json) |
-| `family` | Parents, Family & Children | والدین، اہل و عیال اور اولاد | 8 | [`duas/family.json`](duas/family.json) |
-| `health` | Sickness & Health | بیماری اور صحت | 6 | [`duas/health.json`](duas/health.json) |
-| `weather` | Rain, Wind & Nature | بارش، ہوا اور موسم | 6 | [`duas/weather.json`](duas/weather.json) |
-| `fasting` | Fasting & Ramadan | روزہ اور رمضان | 3 | [`duas/fasting.json`](duas/fasting.json) |
-| `protection` | Protection | حفاظت | 5 | [`duas/protection.json`](duas/protection.json) |
-| `social` | Social Etiquette | معاشرتی آداب | 9 | [`duas/social.json`](duas/social.json) |
-| `death` | Death, Funeral & Graves | موت، جنازہ اور قبرستان | 3 | [`duas/death.json`](duas/death.json) |
-| `quranic` | Quranic Duas (Rabbana) | قرآنی دعائیں (ربنا) | 12 | [`duas/quranic.json`](duas/quranic.json) |
+| `topic` | English | العربية | اردو | Duas | File |
+|---|---|---|---|---|---|
+| `sleep` | Sleeping & Waking | النوم والاستيقاظ | سونا اور جاگنا | 5 | [`duas/sleep.json`](duas/sleep.json) |
+| `home` | Home | المنزل | گھر | 3 | [`duas/home.json`](duas/home.json) |
+| `toilet` | Toilet | الخلاء | بیت الخلاء | 2 | [`duas/toilet.json`](duas/toilet.json) |
+| `wudu` | Wudu (Ablution) | الوضوء | وضو | 3 | [`duas/wudu.json`](duas/wudu.json) |
+| `mosque_prayer` | Mosque & Prayer | المسجد والصلاة | مسجد اور نماز | 11 | [`duas/mosque_prayer.json`](duas/mosque_prayer.json) |
+| `food_drink` | Food & Drink | الطعام والشراب | کھانا پینا | 6 | [`duas/food_drink.json`](duas/food_drink.json) |
+| `clothing` | Clothing | اللباس | لباس | 2 | [`duas/clothing.json`](duas/clothing.json) |
+| `travel` | Travel | السفر | سفر | 5 | [`duas/travel.json`](duas/travel.json) |
+| `distress` | Distress, Anxiety & Debt | الكرب والهم والدَّين | پریشانی، غم اور قرض | 10 | [`duas/distress.json`](duas/distress.json) |
+| `forgiveness` | Forgiveness | المغفرة | مغفرت | 5 | [`duas/forgiveness.json`](duas/forgiveness.json) |
+| `guidance_knowledge` | Guidance, Knowledge & Decisions | الهداية والعلم واتخاذ القرار | ہدایت، علم اور فیصلے | 10 | [`duas/guidance_knowledge.json`](duas/guidance_knowledge.json) |
+| `family` | Parents, Family & Children | الوالدان والأهل والأولاد | والدین، اہل و عیال اور اولاد | 8 | [`duas/family.json`](duas/family.json) |
+| `health` | Sickness & Health | المرض والصحة | بیماری اور صحت | 6 | [`duas/health.json`](duas/health.json) |
+| `weather` | Rain, Wind & Nature | المطر والريح والطبيعة | بارش، ہوا اور موسم | 6 | [`duas/weather.json`](duas/weather.json) |
+| `fasting` | Fasting & Ramadan | الصيام ورمضان | روزہ اور رمضان | 3 | [`duas/fasting.json`](duas/fasting.json) |
+| `protection` | Protection | الحفظ والتحصين | حفاظت | 5 | [`duas/protection.json`](duas/protection.json) |
+| `social` | Social Etiquette | الآداب الاجتماعية | معاشرتی آداب | 9 | [`duas/social.json`](duas/social.json) |
+| `death` | Death, Funeral & Graves | الموت والجنازة والمقابر | موت، جنازہ اور قبرستان | 3 | [`duas/death.json`](duas/death.json) |
+| `quranic` | Quranic Duas (Rabbana) | أدعية قرآنية (ربنا) | قرآنی دعائیں (ربنا) | 12 | [`duas/quranic.json`](duas/quranic.json) |
 
 ### Data Structure
 
@@ -198,35 +207,44 @@ Each file in `duas/` holds one topic:
   "topic": "travel",
   "title_en": "Travel",
   "title_ur": "سفر",
+  "title_ar": "السفر",
   "count": 5,
   "duas": [
     {
       "id": 33,
       "topic": "travel",
       "title": "Riding a Vehicle",
+      "title_ar": "ركوب المركبة",
+      "title_ur": "سواری پر سوار ہوتے وقت",
       "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا ...",
       "transliteration": "Subhanal-ladhi sakhkhara lana hadha ...",
       "translation_english": "Glory be to the One who has subjected this to us ...",
       "translation_urdu": "پاک ہے وہ ذات جس نے اسے ہمارے قابو میں کر دیا ...",
       "when": "When riding a car, plane or any vehicle",
+      "when_ar": "عند ركوب السيارة أو الطائرة أو أي مركبة",
+      "when_ur": "گاڑی، جہاز یا کسی بھی سواری پر سوار ہوتے وقت",
       "reference": "Quran 43:13-14; Sunan Abi Dawud 2602"
     }
   ]
 }
 ```
 
-`Duas.json` contains every dua in one `duas` array, plus a `topics` index (`topic`, `title_en`, `title_ur`, `file`, `count`) for building menus.
+`Duas.json` contains every dua in one `duas` array, plus a `topics` index (`topic`, `title_en`, `title_ur`, `title_ar`, `file`, `count`) for building menus.
 
 | Field | Type | Description |
 |---|---|---|
 | `id` | int | Unique ID across all topics |
 | `topic` | string | Topic key (matches the file name) |
 | `title` | string | Short English title of the dua |
+| `title_ar` | string | Title in Arabic |
+| `title_ur` | string | Title in Urdu |
 | `arabic` | string | Arabic text, vocalized |
 | `transliteration` | string | Latin transliteration |
 | `translation_english` | string | English translation |
 | `translation_urdu` | string | Urdu translation |
-| `when` | string | When or how to recite it |
+| `when` | string | When or how to recite it (English) |
+| `when_ar` | string | `when` in Arabic |
+| `when_ur` | string | `when` in Urdu |
 | `reference` | string | Quran or hadith source |
 
 ## Usage

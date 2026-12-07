@@ -13,7 +13,7 @@ out_dir.mkdir(exist_ok=True)
 for t in data["topics"]:
     duas = [d for d in data["duas"] if d["topic"] == t["topic"]]
     doc = {"topic": t["topic"], "title_en": t["title_en"], "title_ur": t["title_ur"],
-           "count": len(duas), "duas": duas}
+           "title_ar": t["title_ar"], "count": len(duas), "duas": duas}
     (out_dir / f"{t['topic']}.json").write_text(
         json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{t['file']}: {len(duas)}")
